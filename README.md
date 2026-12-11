@@ -10,8 +10,9 @@
 - 💞️Looking to Collaborate: Open to Entry-Level, Junior software Engineering Roles, Open-Source Contributions and Game Development Projects.
   
 - 📫 Get in Touch:
-	• Email: egmckee03@gmail.com
-	• Open to messages directly here
+  - Email: egmckee03@gmail.com
+    
+  - Open to messages directly here
 
 <!---
 LeonSpitfire/LeonSpitfire is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
