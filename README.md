@@ -1,8 +1,12 @@
-- 👋 Hi, I’m LeonSpitfire
-- 👀 I’m interested in coding, creating and playing Video Games. I like to read books,mostly mystery and sci fi or adventure but mostly any book. I love to draw and love to sketch.
-- 🌱 I’m currently learning multiple frameworks including Java, Python, MySQL, SQL itself, SQLite, Database, JavaScript, C++, C#, Rust, and more languages.
-- 💞️ I’m looking to collaborate on any project that I am doing or to further learn about any previous languages I have done and learned and would love to learn more languages in the future.
-- 📫 How to reach me, message me on here or message me on discord or email at egmckee03@gmail.com My discord is Spitfire or spitfire9601
+👋 Hi, I’m LeonSpitfire
+🎓 I have a Bachelors Degree in Computer Information Systems (CIS) from Jacksonville State University with a strong background in computer science and software engineering.
+• 👀 Interests: Software Development, Web Development, Game Design and Development, Reading(Sci-Fi, Mystery and Adventure) and Sketching.
+• 💻 Tech Stack: Front-End and Back-End, including java, JavaScript, Python, C++, C#, Rust, SQL, MySQL, SQLite and more.
+• 🌱 Currently Exploring: Building Full-Stack Applications, Deepening my database architecture skills and understanding, as well as new programming languages and AI.
+• 💞️ Looking to Collaborate: Open to Entry-Level, Junior software Engineering Roles, Open-Source Contributions and Game Development Projects.
+• 📫 Get in Touch:
+	• Email: egmckee03@gmail.com
+	• Open to messages directly here
 
 <!---
 LeonSpitfire/LeonSpitfire is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
